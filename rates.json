@@ -1,10 +1,10 @@
 {
  "source": "Central Bank of the UAE - Exchange rates against UAE Dirham",
  "sourceUrl": "https://www.centralbank.ae/en/forex-eibor/exchange-rates/",
- "cbuaeUpdated": "2026-12-22T18:05:15+04:00",
- "cbuaeUpdatedText": "Tuesday 22 December 2026 06:05:15 PM",
- "rateDate": "2026-12-22",
- "fetchedAt": "2026-12-23T00:52:53+04:00",
+ "cbuaeUpdated": "2026-12-23T18:05:15+04:00",
+ "cbuaeUpdatedText": "Wednesday 23 December 2026 06:05:15 PM",
+ "rateDate": "2026-12-23",
+ "fetchedAt": "2026-12-24T00:45:06+04:00",
  "rates": [
   {
    "name": "US Dollar",
@@ -14,32 +14,32 @@
   {
    "name": "Argentine Peso",
    "code": "ARS",
-   "aed": 0.002257
+   "aed": 0.002254
   },
   {
    "name": "Australian Dollar",
    "code": "AUD",
-   "aed": 2.387065
+   "aed": 2.380875
   },
   {
    "name": "Bangladesh Taka",
    "code": "BDT",
-   "aed": 0.029345
+   "aed": 0.029385
   },
   {
    "name": "Bahrani Dinar",
    "code": "BHD",
-   "aed": 9.741638
+   "aed": 9.740604
   },
   {
    "name": "Brunei Dollar",
    "code": "BND",
-   "aed": 2.823263
+   "aed": 2.820877
   },
   {
    "name": "Brazilian Real",
    "code": "BRL",
-   "aed": 0.648164
+   "aed": 0.648142
   },
   {
    "name": "Botswana Pula",
@@ -49,77 +49,77 @@
   {
    "name": "Belarus Rouble",
    "code": "BYN",
-   "aed": 1.218844
+   "aed": 1.221154
   },
   {
    "name": "Canadian Dollar",
    "code": "CAD",
-   "aed": 2.560661
+   "aed": 2.552474
   },
   {
    "name": "Swiss Franc",
    "code": "CHF",
-   "aed": 4.251071
+   "aed": 4.237826
   },
   {
    "name": "Chilean Peso",
    "code": "CLP",
-   "aed": 0.003637
+   "aed": 0.003604
   },
   {
    "name": "Chinese Yuan - Offshore",
    "code": "CNH",
-   "aed": 0.547211
+   "aed": 0.547309
   },
   {
    "name": "Chinese Yuan",
    "code": "CNY",
-   "aed": 0.547579
+   "aed": 0.547881
   },
   {
    "name": "Colombian Peso",
    "code": "COP",
-   "aed": 0.001057
+   "aed": 0.001049
   },
   {
    "name": "Czech Koruna",
    "code": "CZK",
-   "aed": 0.160715
+   "aed": 0.160092
   },
   {
    "name": "Danish Krone",
    "code": "DKK",
-   "aed": 0.525454
+   "aed": 0.524029
   },
   {
    "name": "Algerian Dinar",
    "code": "DZD",
-   "aed": 0.026206
+   "aed": 0.02618
   },
   {
    "name": "Egypt Pound",
    "code": "EGP",
-   "aed": 0.068237
+   "aed": 0.068135
   },
   {
    "name": "Euro",
    "code": "EUR",
-   "aed": 3.927807
+   "aed": 3.917333
   },
   {
    "name": "GB Pound",
    "code": "GBP",
-   "aed": 4.699513
+   "aed": 4.680049
   },
   {
    "name": "Hongkong Dollar",
    "code": "HKD",
-   "aed": 0.468808
+   "aed": 0.46864
   },
   {
    "name": "Hungarian Forint",
    "code": "HUF",
-   "aed": 0.010704
+   "aed": 0.010683
   },
   {
    "name": "Indonesia Rupiah",
@@ -129,12 +129,12 @@
   {
    "name": "Indian Rupee",
    "code": "INR",
-   "aed": 0.039576
+   "aed": 0.039553
   },
   {
    "name": "Iceland Krona",
    "code": "ISK",
-   "aed": 0.028879
+   "aed": 0.028847
   },
   {
    "name": "Jordan Dinar",
@@ -144,17 +144,17 @@
   {
    "name": "Japanese Yen",
    "code": "JPY",
-   "aed": 0.022713
+   "aed": 0.022688
   },
   {
    "name": "Kenya Shilling",
    "code": "KES",
-   "aed": 0.028185
+   "aed": 0.028228
   },
   {
    "name": "Korean Won",
    "code": "KRW",
-   "aed": 0.002743
+   "aed": 0.002742
   },
   {
    "name": "Kuwaiti Dinar",
@@ -164,7 +164,7 @@
   {
    "name": "Kazakhstan Tenge",
    "code": "KZT",
-   "aed": 0.007935
+   "aed": 0.007966
   },
   {
    "name": "Lebanon Pound",
@@ -179,82 +179,82 @@
   {
    "name": "Moroccan Dirham",
    "code": "MAD",
-   "aed": 0.355373
+   "aed": 0.355938
   },
   {
    "name": "Macedonia Denar",
    "code": "MKD",
-   "aed": 0.063781
+   "aed": 0.063626
   },
   {
    "name": "Mexican Peso",
    "code": "MXN",
-   "aed": 0.183788
+   "aed": 0.182716
   },
   {
    "name": "Malaysia Ringgit",
    "code": "MYR",
-   "aed": 0.879535
+   "aed": 0.880695
   },
   {
    "name": "Nigerian Naira",
    "code": "NGN",
-   "aed": 0.002626
+   "aed": 0.002624
   },
   {
    "name": "Norwegian Krone",
    "code": "NOK",
-   "aed": 0.368817
+   "aed": 0.367448
   },
   {
    "name": "NewZealand Dollar",
    "code": "NZD",
-   "aed": 1.977439
+   "aed": 1.971177
   },
   {
    "name": "Omani Rial",
    "code": "OMR",
-   "aed": 9.538713
+   "aed": 9.538961
   },
   {
    "name": "Peru Sol",
    "code": "PEN",
-   "aed": 1.055043
+   "aed": 1.050156
   },
   {
    "name": "Philippine Piso",
    "code": "PHP",
-   "aed": 0.057195
+   "aed": 0.05718
   },
   {
    "name": "Pakistan Rupee",
    "code": "PKR",
-   "aed": 0.013281
+   "aed": 0.013279
   },
   {
    "name": "Polish Zloty",
    "code": "PLN",
-   "aed": 0.885772
+   "aed": 0.883577
   },
   {
    "name": "Qatari Riyal",
    "code": "QAR",
-   "aed": 1.007628
+   "aed": 1.007462
   },
   {
    "name": "Serbian Dinar",
    "code": "RSD",
-   "aed": 0.033353
+   "aed": 0.03325
   },
   {
    "name": "Russia Rouble",
    "code": "RUB",
-   "aed": 0.044542
+   "aed": 0.044407
   },
   {
    "name": "Saudi Riyal",
    "code": "SAR",
-   "aed": 0.979098
+   "aed": 0.97889
   },
   {
    "name": "Sudanese Pound",
@@ -264,47 +264,47 @@
   {
    "name": "Swedish Krona",
    "code": "SEK",
-   "aed": 0.34909
+   "aed": 0.348848
   },
   {
    "name": "Singapore Dollar",
    "code": "SGD",
-   "aed": 2.823263
+   "aed": 2.820661
   },
   {
    "name": "Thai Baht",
    "code": "THB",
-   "aed": 0.107761
+   "aed": 0.107793
   },
   {
    "name": "Tunisian Dinar",
    "code": "TND",
-   "aed": 1.183723
+   "aed": 1.181362
   },
   {
    "name": "Turkish Lira",
    "code": "TRY",
-   "aed": 0.071356
+   "aed": 0.071321
   },
   {
    "name": "Trin Tob Dollar",
    "code": "TTD",
-   "aed": 0.540566
+   "aed": 0.540535
   },
   {
    "name": "Taiwan Dollar",
    "code": "TWD",
-   "aed": 0.110898
+   "aed": 0.111039
   },
   {
    "name": "Tanzania Shilling",
    "code": "TZS",
-   "aed": 0.001315
+   "aed": 0.001305
   },
   {
    "name": "Uganda Shilling",
    "code": "UGX",
-   "aed": 0.000846
+   "aed": 0.000849
   },
   {
    "name": "Vietnam Dong",
@@ -314,17 +314,17 @@
   {
    "name": "Yemen Rial",
    "code": "YER",
-   "aed": 0.01554
+   "aed": 0.015529
   },
   {
    "name": "South Africa Rand",
    "code": "ZAR",
-   "aed": 0.20568
+   "aed": 0.206149
   },
   {
    "name": "Zambian Kwacha",
    "code": "ZMW",
-   "aed": 0.163404
+   "aed": 0.16232
   },
   {
    "name": "Azerbaijan manat",
@@ -339,7 +339,7 @@
   {
    "name": "Ethiopian birr",
    "code": "ETB",
-   "aed": 0.022693
+   "aed": 0.02274
   },
   {
    "name": "Iraqi dinar",
@@ -349,27 +349,27 @@
   {
    "name": "Israeli new shekel",
    "code": "ILS",
-   "aed": 1.097678
+   "aed": 1.109852
   },
   {
    "name": "Libyan dinar",
    "code": "LYD",
-   "aed": 0.561295
+   "aed": 0.560875
   },
   {
    "name": "Mauritian rupee",
    "code": "MUR",
-   "aed": 0.077446
+   "aed": 0.077414
   },
   {
    "name": "Nepalese rupee",
    "code": "NPR",
-   "aed": 0.024736
+   "aed": 0.024721
   },
   {
    "name": "Romanian leu",
    "code": "RON",
-   "aed": 0.734309
+   "aed": 0.732391
   },
   {
    "name": "Syrian pound",
@@ -384,7 +384,7 @@
   {
    "name": "Uzbekistani som",
    "code": "UZS",
-   "aed": 0.000305
+   "aed": 0.000304
   },
   {
    "name": "Iranian rial",
